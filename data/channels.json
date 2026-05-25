@@ -1,0 +1,138 @@
+{
+  "version": 1,
+  "folders": [
+    {
+      "id": "programacao",
+      "name": "Programação",
+      "channels": [
+        {
+          "id": "manodeyvin",
+          "name": "Mano Deyvin",
+          "handle": "@manodeyvin",
+          "thumbnail": "",
+          "channelUrl": "https://www.youtube.com/@manodeyvin"
+        },
+        {
+          "id": "cursoemvideo",
+          "name": "Curso em Vídeo",
+          "handle": "@cursoemvideo",
+          "thumbnail": "",
+          "channelUrl": "https://www.youtube.com/@cursoemvideo"
+        }
+      ]
+    },
+    {
+      "id": "culinaria",
+      "name": "Culinária",
+      "channels": [
+        {
+          "id": "patricia-leite",
+          "name": "Nutricionista Patrícia Leite",
+          "handle": "@NutricionistaPatriciaLeite",
+          "thumbnail": "",
+          "channelUrl": "https://www.youtube.com/@NutricionistaPatriciaLeite"
+        },
+        {
+          "id": "ana-maria-brogui",
+          "name": "Ana Maria Brogui",
+          "handle": "@anamariabrogui",
+          "thumbnail": "",
+          "channelUrl": "https://www.youtube.com/@anamariabrogui"
+        },
+        {
+          "id": "canal-brasil",
+          "name": "Canal Brasil",
+          "handle": "@CanalBrasil",
+          "thumbnail": "",
+          "channelUrl": "https://www.youtube.com/@CanalBrasil"
+        }
+      ]
+    },
+    {
+      "id": "doramas",
+      "name": "Doramas",
+      "channels": [
+        {
+          "id": "rainha-do-romance",
+          "name": "Rainha do Romance",
+          "handle": "@RainhadoRomance",
+          "thumbnail": "",
+          "channelUrl": "https://www.youtube.com/@RainhadoRomance"
+        },
+        {
+          "id": "bora-drama-bora",
+          "name": "Bora Drama Bora",
+          "handle": "@BoraDramaBora",
+          "thumbnail": "",
+          "channelUrl": "https://www.youtube.com/@BoraDramaBora"
+        }
+      ]
+    },
+    {
+      "id": "maquiagem",
+      "name": "Maquiagem",
+      "channels": [
+        {
+          "id": "maquiagem-inspiradora",
+          "name": "Maquiagem Inspiradora",
+          "handle": "@maquiageminspiradora",
+          "thumbnail": "",
+          "channelUrl": "https://www.youtube.com/@maquiageminspiradora"
+        }
+      ]
+    },
+    {
+      "id": "ao-vivo",
+      "name": "Ao Vivo",
+      "channels": [
+        {
+          "id": "gptv",
+          "name": "GPTV",
+          "handle": "@GPTV",
+          "thumbnail": "",
+          "channelUrl": "https://www.youtube.com/@GPTV"
+        },
+        {
+          "id": "ressaca-motor",
+          "name": "Ressaca Motor",
+          "handle": "@RessacaMotor",
+          "thumbnail": "",
+          "channelUrl": "https://www.youtube.com/@RessacaMotor"
+        }
+      ]
+    },
+    {
+      "id": "documentarios",
+      "name": "Documentários",
+      "channels": [
+        {
+          "id": "doc-ucnxsjembhd6lmfrst2prhvg",
+          "name": "Documentários",
+          "handle": "",
+          "thumbnail": "",
+          "channelUrl": "https://www.youtube.com/channel/UCNXsJeMBhd6lMfrsT2prhvg"
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "name": "Games",
+      "channels": [
+        {
+          "id": "blonkz",
+          "name": "Blonkz",
+          "handle": "@blonkz",
+          "thumbnail": "",
+          "channelUrl": "https://www.youtube.com/@blonkz"
+        },
+        {
+          "id": "lira78x",
+          "name": "Lira78X",
+          "handle": "@Lira78X",
+          "thumbnail": "",
+          "channelUrl": "https://www.youtube.com/@Lira78X"
+        }
+      ]
+    }
+  ]
+}

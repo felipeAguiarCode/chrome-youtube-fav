@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Favs",
+  "version": "1.0.0",
+  "description": "Organize seus canais favoritos do YouTube em pastas, com carrosseis estilo Netflix.",
+  "permissions": ["sidePanel", "storage", "tabs"],
+  "host_permissions": ["https://www.youtube.com/*"],
+  "action": {
+    "default_title": "YouTube Favs"
+  },
+  "side_panel": {
+    "default_path": "index.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
