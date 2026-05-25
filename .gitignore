@@ -12,3 +12,6 @@ desktop.ini
 # Logs / temp
 *.log
 *.tmp
+
+# Build artifacts (zip de upload para a Chrome Web Store)
+.build/
